@@ -13,6 +13,7 @@
 <p align="left">
 <a href="https://instagram.com/iafaaqanwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iafaaqanwar" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/iafaaqanwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="iafaaqanwar" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/iafaaqanwar/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="iafaaqanwar" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
